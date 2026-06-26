@@ -1,0 +1,7 @@
+{
+    "timestamp": 123456,
+    "mode": "seed",
+    "target_identifier": "1XyZ",
+    "client_signature": "John Doe",
+    "status": "SUCCESS"
+}

@@ -1,0 +1,6 @@
+&bitcoin::secp256k1::PublicKey
+PubkeyHash: From<&bitcoin::secp256k1::PublicKey>
+From<&CompressedPublicKey>
+From<&bitcoin::PublicKey>
+From<bitcoin::PublicKey>
+From<bitcoin::bitcoin_hashes::hash160::Hash>

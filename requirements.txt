@@ -1,0 +1,6 @@
+requests>=2.31.0
+click>=8.1.7
+rich>=13.7.0
+pycryptodomex>=3.20.0
+eth-hash>=0.7.0
+pydantic>=2.7.0

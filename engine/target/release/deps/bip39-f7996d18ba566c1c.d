@@ -1,0 +1,11 @@
+/home/mal4crypt404/Mnemos/engine/target/release/deps/bip39-f7996d18ba566c1c.d: /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/lib.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/internal_macros.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/language/mod.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/language/english.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/pbkdf2.rs
+
+/home/mal4crypt404/Mnemos/engine/target/release/deps/libbip39-f7996d18ba566c1c.rlib: /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/lib.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/internal_macros.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/language/mod.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/language/english.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/pbkdf2.rs
+
+/home/mal4crypt404/Mnemos/engine/target/release/deps/libbip39-f7996d18ba566c1c.rmeta: /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/lib.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/internal_macros.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/language/mod.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/language/english.rs /home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/pbkdf2.rs
+
+/home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/lib.rs:
+/home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/internal_macros.rs:
+/home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/language/mod.rs:
+/home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/language/english.rs:
+/home/mal4crypt404/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/bip39-2.2.2/src/pbkdf2.rs:
